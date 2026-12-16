@@ -1,0 +1,390 @@
+{
+  "repo": "china-listed-company-filings",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "cninfo_operating_cells_full.parquet",
+      "rows": 2847209,
+      "bytes": 40403245,
+      "columns": [
+        {
+          "column": "announcement_id",
+          "type": "BIGINT"
+        },
+        {
+          "column": "sec_code",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "sec_name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "publish_date",
+          "type": "DATE"
+        },
+        {
+          "column": "title",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "pdf_url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "page",
+          "type": "BIGINT"
+        },
+        {
+          "column": "table_index",
+          "type": "BIGINT"
+        },
+        {
+          "column": "section",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "unit_note",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "row_index",
+          "type": "BIGINT"
+        },
+        {
+          "column": "col_index",
+          "type": "BIGINT"
+        },
+        {
+          "column": "row_label",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "col_label",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "value_raw",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "value_number",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "direction",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "unit",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    },
+    {
+      "file": "cninfo_recent_2024_2026.parquet",
+      "rows": 731808,
+      "bytes": 10043274,
+      "columns": [
+        {
+          "column": "announcement_id",
+          "type": "BIGINT"
+        },
+        {
+          "column": "sec_code",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "sec_name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "publish_date",
+          "type": "DATE"
+        },
+        {
+          "column": "title",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "pdf_url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "page",
+          "type": "BIGINT"
+        },
+        {
+          "column": "table_index",
+          "type": "BIGINT"
+        },
+        {
+          "column": "section",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "unit_note",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "row_index",
+          "type": "BIGINT"
+        },
+        {
+          "column": "col_index",
+          "type": "BIGINT"
+        },
+        {
+          "column": "row_label",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "col_label",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "value_raw",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "value_number",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "direction",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "unit",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "cninfo_ev_new_energy_slice.parquet",
+      "rows": 275743,
+      "bytes": 2552442,
+      "columns": [
+        {
+          "column": "announcement_id",
+          "type": "BIGINT"
+        },
+        {
+          "column": "sec_code",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "sec_name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "publish_date",
+          "type": "DATE"
+        },
+        {
+          "column": "title",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "pdf_url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "page",
+          "type": "BIGINT"
+        },
+        {
+          "column": "table_index",
+          "type": "BIGINT"
+        },
+        {
+          "column": "section",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "unit_note",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "row_index",
+          "type": "BIGINT"
+        },
+        {
+          "column": "col_index",
+          "type": "BIGINT"
+        },
+        {
+          "column": "row_label",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "col_label",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "value_raw",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "value_number",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "direction",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "unit",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "cninfo_ai_semiconductor_slice.parquet",
+      "rows": 28902,
+      "bytes": 511891,
+      "columns": [
+        {
+          "column": "announcement_id",
+          "type": "BIGINT"
+        },
+        {
+          "column": "sec_code",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "sec_name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "publish_date",
+          "type": "DATE"
+        },
+        {
+          "column": "title",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "pdf_url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "page",
+          "type": "BIGINT"
+        },
+        {
+          "column": "table_index",
+          "type": "BIGINT"
+        },
+        {
+          "column": "section",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "unit_note",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "row_index",
+          "type": "BIGINT"
+        },
+        {
+          "column": "col_index",
+          "type": "BIGINT"
+        },
+        {
+          "column": "row_label",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "col_label",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "value_raw",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "value_number",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "direction",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "unit",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "cninfo_announcements_index.parquet",
+      "rows": 136314,
+      "bytes": 4572666,
+      "columns": [
+        {
+          "column": "sec_code",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "sec_name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "org_id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "announcement_id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "title",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "publish_date",
+          "type": "DATE"
+        },
+        {
+          "column": "announcement_time",
+          "type": "BIGINT"
+        },
+        {
+          "column": "page_column",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "announcement_type",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "adjunct_url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "pdf_url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "adjunct_size",
+          "type": "BIGINT"
+        },
+        {
+          "column": "adjunct_type",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "series",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 0
+    }
+  ]
+}
